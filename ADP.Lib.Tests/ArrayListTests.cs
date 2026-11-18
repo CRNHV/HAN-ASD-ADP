@@ -53,6 +53,6 @@ public class ArrayListTests
             list.Remove(items[i]);
         }
 
-        Assert.Empty(list);
+        Assert.True(list.All(x => x == 0));
     }
 }

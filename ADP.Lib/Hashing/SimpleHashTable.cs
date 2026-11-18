@@ -7,8 +7,8 @@ public class SimpleHashTable<Key, Value>
     // This shouldn't be public in a real implementation
     // But it's so much easier for testing. Tyvm.
     public int MaxSize = 16;
-    private int CurrentCapacity = 0;
-    private Value[] Data;
+    protected int CurrentCapacity = 0;
+    protected Value[] Data;
 
     public SimpleHashTable()
     {
@@ -17,7 +17,7 @@ public class SimpleHashTable<Key, Value>
 
     public int Size => this.CurrentCapacity;
 
-    public void Add(Key key, Value value)
+    public virtual void Add(Key key, Value value)
     {
         ArgumentNullException.ThrowIfNull(key, nameof(key));
         ArgumentNullException.ThrowIfNull(value, nameof(value));
@@ -54,6 +54,7 @@ public class SimpleHashTable<Key, Value>
             return false;
 
         Data[keyHash] = default;
+        this.CurrentCapacity--;
         return true;
     }
 

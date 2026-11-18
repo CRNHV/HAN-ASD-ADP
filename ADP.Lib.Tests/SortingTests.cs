@@ -12,7 +12,7 @@ public class SortingTests
     {
         { "InsertionSort", insertionSort },
         { "MergeSort", mergeSort },
-        { "QuickSort", mergeSort }
+        { "QuickSort", quickSort }
     };
 
     [Theory]

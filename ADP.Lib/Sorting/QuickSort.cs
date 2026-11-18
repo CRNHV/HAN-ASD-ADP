@@ -54,7 +54,7 @@ public class QuickSort : ISortingAlgorithm
                 left++;
             }
 
-            while (arr[left].CompareTo(pivot) > 0)
+            while (arr[right].CompareTo(pivot) > 0)
             {
                 right--;
             }
