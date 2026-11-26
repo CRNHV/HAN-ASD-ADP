@@ -16,6 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ADP.Lib\ADP.Lib.csproj" />
+    <ProjectReference Include="..\ADP.Osrs\ADP.Osrs.csproj" />
   </ItemGroup>
 
   <ItemGroup>

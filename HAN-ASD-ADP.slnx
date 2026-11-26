@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="ADP.Lib.Tests/ADP.Lib.Tests.csproj" />
   <Project Path="ADP.Lib/ADP.Lib.csproj" />
+  <Project Path="ADP.Osrs.Viewer/ADP.Osrs.Viewer.csproj" />
+  <Project Path="ADP.Osrs/ADP.Osrs.csproj" />
 </Solution>
